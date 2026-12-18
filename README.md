@@ -1,40 +1,22 @@
-# <div align="center">Hello, I am Feryael Justice</div>
-
 <div align="center">
+  <h1>Fernando González · Feryael Justice</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&center=true&vCenter=true&width=800&lines=Android+Developer+focused+on+modern%2C+secure+and+scalable+apps;Frontend-focused+Fullstack+Web+Developer;AI+%26+Cybersecurity+specialization+in+progress+and+completed" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=900&center=true&vCenter=true&width=800&lines=Android+Developer+focused+on+modern%2C+secure+and+scalable+apps;Frontend-focused+Fullstack+Web+Developer;Compose+Multiplatform+%26+KMP+in+progress" alt="Typing SVG" />
   </a>
+  <p><em>Android first (Kotlin · Jetpack Compose · KMP) · Fullstack web &amp; security-minded engineering.</em></p>
 </div>
-
-<div align="center">
-  <em>
-    Mobile developer specialized in Android, building clean, user-centered products with Kotlin,
-    Jetpack Compose, MVVM, and Clean Architecture, besides improving everyday with Compose Multiplatform (CMP) & Kotlin Multiplatform (KMP).
-    I also work as a fullstack web developer with a strong frontend focus, creating modern web
-    experiences with React, Vue, Laravel, TypeScript, and Node.js.
-  </em>
-</div>
-
-<br>
 
 ## About Me
 
-Hello and welcome. I am Fernando Gonzalez Serrano, also known as **Feryael Justice**, a developer from Spain focused on building polished digital products across mobile and web.
+I am Fernando (**Feryael Justice**), a developer from Mallorca focused on **Android** (Kotlin, Jetpack Compose, MVVM, Clean Architecture, including banking/enterprise work with NTT Data / Exis TI) and **fullstack web** with a frontend focus (React, Vue, Laravel, TypeScript, Node.js).
 
-My main focus is **Android development**. I enjoy creating modern, secure, and scalable applications with strong architecture, clean code practices, and careful attention to user experience. I have professional experience contributing to enterprise and banking environments, including Android work delivered in collaboration with NTT Data.
-
-Alongside mobile, I am also a **fullstack web developer with a frontend-oriented profile**. I have worked with Laravel, Vue.js, React, TypeScript, JavaScript, and backend integrations, always aiming for usability, performance, and maintainable code.
-
-My technical profile is reinforced by formal training in **Artificial Intelligence and Big Data** and a completed specialization in **Cybersecurity in IT Environments**, which gives me a broader perspective on secure software, automation, and the future of intelligent products.
-
-I am always interested in building meaningful products, collaborating with solid teams, and taking on challenging opportunities in Android, frontend, and product-focused engineering.
+Formal training in **AI & Big Data** and **IT Cybersecurity** shapes how I approach architecture, debugging, and end-to-end product reliability.
 
 ## Currently Working On & Learning
 
-- **Mobile Engineering:** Expanding with Compose Multiplatform (CMP) and Kotlin Multiplatform (KMP) for shared codebases across Android and iOS.
-- **Modern Android Architecture:** Jetpack Compose, Clean Architecture, reactive StateFlow / Coroutines, and robust automated testing.
-- **Applied AI & Security:** Applying official specializations in AI, Big Data, and IT cybersecurity to modern software architecture.
-- **Fullstack Web:** Building responsive frontend apps and robust backend integrations with TypeScript, React, Vue, Laravel, and Node.js.
+- **Mobile Engineering:** Compose Multiplatform (CMP) and Kotlin Multiplatform (KMP) for shared logic across Android and iOS.
+- **Modern Android:** Jetpack Compose, Clean Architecture, `StateFlow` / Coroutines, and automated testing.
+- **Web & Security:** React, Vue, TypeScript, Laravel, Node.js, and practical application security.
 
 ## Socials
 
@@ -59,6 +41,7 @@ I am always interested in building meaningful products, collaborating with solid
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=flat&logo=mongodb&logoColor=white)
 
 ### Mobile Development
 
@@ -81,13 +64,11 @@ I am always interested in building meaningful products, collaborating with solid
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white)
 
 ### Tools, Security & AI
 
 ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
@@ -95,25 +76,31 @@ I am always interested in building meaningful products, collaborating with solid
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111827?style=flat&logo=hackthebox&logoColor=9FEF00)
 ![Artificial%20Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=flat&logo=openai&logoColor=white)
 
-## Featured Projects
+## Projects I've Shipped
 
-| Project | Description | Key Stack | Link |
+From native Android apps to full-stack platforms — real products, real users.
+
+| Project | Description | Stack | Link |
 | :--- | :--- | :--- | :---: |
-| [**CompoundInterestMaster**](https://github.com/FeryaelJustice/CompoundInterestMaster) | Financial calculator app with dynamic interest projections, reactive state management, and interactive charts. | Kotlin, Compose, Clean Arch, Vico Charts, StateFlow, Unit Tests | [Repository](https://github.com/FeryaelJustice/CompoundInterestMaster) |
-| [**SuperNewsApp**](https://github.com/FeryaelJustice/SuperNewsApp) | Modern Android news browser consuming live REST feeds with Material 3 design and offline-ready flow. | Kotlin, Compose, Retrofit, Coroutines, Flow, MVVM | [Repository](https://github.com/FeryaelJustice/SuperNewsApp) |
-| [**signal-vault**](https://github.com/FeryaelJustice/signal-vault) | Zero-knowledge encrypted notes and real-time collaboration rooms across mobile and web platforms. | Spring Boot, WebSockets, Next.js, Compose, SwiftUI | [Repository](https://github.com/FeryaelJustice/signal-vault) |
-| [**MiraiLink**](https://github.com/FeryaelJustice/MiraiLink) | Community social platform for gaming and anime enthusiasts with custom backend microservices. | Jetpack Compose, Clean Arch, Hilt, Node.js, Express, JWT | [Repository](https://github.com/FeryaelJustice/MiraiLink) |
-| [**portfolio-dev-pro**](https://github.com/FeryaelJustice/portfolio-dev-pro) | Personal developer showcase built with fluid animations, high performance, and responsive design. | Astro, React, TypeScript, Tailwind CSS, Material 3 Expressive | [Repository](https://github.com/FeryaelJustice/portfolio-dev-pro) |
+| **Store Frame** | Browser tool for Play Store & App Store screenshots with local FLUX.2 Klein AI backgrounds and ZIP export. | Astro, React, TS, WebGPU, ONNX | [Code](https://github.com/FeryaelJustice/store-frame) |
+| **Signal Vault** | End-to-end encrypted messaging & vault across Web, Android, and iOS. | Spring Boot, STOMP, Next.js, Compose, SwiftUI | [Code](https://github.com/FeryaelJustice/signal-vault) |
+| **Vince Pro Shop** | Full-stack billiards e-commerce (Stripe, AI chatbot, ML suggestions) + KMP mobile companion (iOS/Android). | Next.js, Express, MySQL, KMP, Ktor | [Web](https://github.com/FeryaelJustice/vince-pro-shop-web) · [App](https://github.com/FeryaelJustice/vince-pro-shop-mobile) |
+| **MiraiLink** | Social app for anime & gaming fans with its own Express.js backend. | Kotlin, Compose, Hilt, Express | [Code](https://github.com/FeryaelJustice/MiraiLink) |
+| **Compound Interest Master** | Financial calculator with Vico charts, `StateFlow`, and unit/UI/E2E tests. | Kotlin, Compose, Hilt, Material 3 | [Code](https://github.com/FeryaelJustice/CompoundInterestMaster) |
+| **Super Snake Game** | Classic 2D Snake with Firebase leaderboards and Google Sign-In. | Kotlin, Compose, Hilt, Firebase | [Code](https://github.com/FeryaelJustice/SuperSnakeGame) |
+| **Super News App** | News reader built with SOLID principles, Retrofit, and MVVM. | Kotlin, Compose, Hilt, Retrofit | [Code](https://github.com/FeryaelJustice/SuperNewsApp) |
+| **Hotel Aura de Mallorca** | Hotel web app with weather-driven bookings, QR codes, reCAPTCHA, and 2FA. | React, Express, Socket.io, i18next | [Live](https://hotel-aura-de-mallorca.vercel.app/) |
+| **Feryael Dev** | Programming YouTube channel focused on Android projects and engineering topics. | Android, Kotlin, Compose | [YouTube](https://www.youtube.com/channel/UCTyU8XX48ICGslCl_6q9PwA) |
 
 ## Education & Certifications
 
-- Specialization Course in Artificial Intelligence and Big Data, IEDIB, 2025 to 2026
-- Google Academy x Santander course in Artificial Intelligence and Productivity, 2025
-- Jetpack Compose course, Appcademy, 2025
-- Kotlin Multiplatform and Compose Multiplatform course, Appcademy, 2025
-- Higher Technician in Web Application Development, CIFP Pau Casesnoves, 2022 to 2023
-- Specialization in Cybersecurity in IT Environments, CIFP Francesc de Borja Moll, 2021 to 2022
-- Higher Technician in Multiplatform Application Development, CIFP Francesc de Borja Moll, 2018 to 2020
+- Specialization Course in Artificial Intelligence and Big Data, IEDIB (2025–2026)
+- Google Academy x Santander - AI and Productivity (2025)
+- Jetpack Compose - Appcademy (2025)
+- Kotlin Multiplatform & Compose Multiplatform - Appcademy (2025)
+- Higher Technician in Web Application Development (DAW), CIFP Pau Casesnoves (2022–2023)
+- Specialization in Cybersecurity in IT Environments, CIFP Francesc de Borja Moll (2021–2022)
+- Higher Technician in Multiplatform Application Development (DAM), CIFP Francesc de Borja Moll (2018–2020)
 
 ## GitHub Stats
 
@@ -122,15 +109,9 @@ I am always interested in building meaningful products, collaborating with solid
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=FeryaelJustice&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="FeryaelJustice top languages" />
 </div>
 
-## Contact & Collaboration
+## Contact
 
-Open to new challenges, collaborative projects, and engineering opportunities in Android, mobile, and web development. Feel free to reach out!
-
-- Email: `nano9gs@hotmail.es`
-- Alternative email: `fgonzalezserrano10@gmail.com`
-- CV: [View my CV](./doc/CV_Fernando_Gonzalez_Serrano_en.pdf)
-
-<br>
+- Email: `nano9gs@hotmail.es` · `fgonzalezserrano10@gmail.com`
 
 <div align="center">
   <sub><img src="https://komarev.com/ghpvc/?username=FeryaelJustice&label=Profile%20views&color=0e75b6&style=flat" alt="FeryaelJustice profile views" /></sub>
